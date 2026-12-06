@@ -1,0 +1,24 @@
+ Roll Number: 2601010175
+ Date: Sun Dec  6 13:02:35 UTC 2026
+====================================
+ SYSTEM INFORMATION REPORT
+ Author: Sachin Sharma
+ Roll Number: 2601010175
+ Date: Sun Dec  6 13:02:35 UTC 2026
+====================================
+
+CPU INFORMATION:
+Model name:                              AMD Ryzen 5 40 with Radeon Graphics
+CPU(s):                                  8
+
+MEMORY INFORMATION:
+Total Memory: 7.4Gi
+Used Memory: 521Mi
+
+TOP 3 PROCESSES BY CPU USAGE:
+    PID COMMAND         %CPU
+    517 bash             7.1
+      1 systemd          0.7
+     89 systemd-udevd    0.2
+
+Report generated successfully.
